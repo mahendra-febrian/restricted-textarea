@@ -1,0 +1,68 @@
+/* || FONTS */
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+/* || RESET */
+textarea {
+  font-family: inherit;
+  font-optical-sizing: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+}
+
+/* || GENERAL STYLES */
+/* BLOCKS */
+body {
+  align-items: center;
+  display: flex;
+  font-family: "Nunito", sans-serif;
+  font-optical-sizing: auto;
+  font-style: normal;
+  font-weight: 600;
+  justify-content: center;
+  min-height: 100vh;
+}
+
+/* #region COPY THIS REGION */
+    /* || GENERAL STYLES */
+    /* BLOCKS */
+    .restricted-textarea__fieldset {
+    border: none;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    width: 75vw;
+    }
+
+    /* ELEMENTS */
+    .restricted-textarea__label {
+        font-size: 2rem;
+    }
+
+    .restricted-textarea__textarea {
+    border-radius: 27px;
+    border: 2px solid black;
+    padding-bottom: 2rem;
+    padding: 1rem;
+    resize: none;
+    }
+
+    .restricted-textarea__length-counter {
+    bottom: .5rem;
+    font-size: .75rem;
+    margin-top: 5px;
+    position: absolute;
+    right: 2rem;
+    }
+
+    /* MODIFIERS */
+    .restricted-textarea__textarea--max-length-reached {
+    border-color: red;
+    color: red;
+    outline-color: red;
+    }
+
+    .restricted-textarea__length-counter--max-length-reached {
+    color: red;
+    }
+
+/* #endregion COPY THIS REGION */
